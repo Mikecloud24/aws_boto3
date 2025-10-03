@@ -61,7 +61,9 @@ aws configure
 2. Create a virtual environment and install boto3, run the following commands one after the other to actualize the venv.
 
 python3 -m venv myenv
+
 source myenv/bin/activate
+
 pip install boto3
 
 
